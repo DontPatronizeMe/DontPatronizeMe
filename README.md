@@ -4,6 +4,6 @@
 
 <p align="center"> <img src="https://files.catbox.moe/ok4lwh.webp">
 
-<p align="center"> $\text{\color{#450305} Ivan.}$ &nbsp; &nbsp; $\text{\color{#825A5A} c+h}$ $\text{\color{#7F6179} encouraged}$ &nbsp; $\text{\color{#AC9B89} unless}$ $\text{\color{#B0B396} on}$ &nbsp; $\text{\color{#BCBD9D} DNI.}$ &nbsp; &nbsp; <img src="https://files.catbox.moe/wlywb1.webp"
+<p align="center"> $\text{\color{#450305} Ivan / Tumor.}$ &nbsp; &nbsp; $\text{\color{#825A5A} c+h}$ $\text{\color{#7F6179} encouraged}$ &nbsp; $\text{\color{#AC9B89} unless}$ $\text{\color{#B0B396} on}$ &nbsp; $\text{\color{#BCBD9D} DNI.}$ &nbsp; &nbsp; <img src="https://files.catbox.moe/wlywb1.webp"
 
 <p align="center"> <img src="https://cdn.imageurlgenerator.com/uploads/49ca5556-3375-4fa2-b1e8-c1da79ae45eb.gif">
